@@ -1,0 +1,16 @@
+HS Matchplay – Logo-Update 1.1.1
+
+Alle neun App-Dateien aus diesem ZIP direkt im bestehenden GitHub-Repository
+Harry-68/hs-matchplay hochladen und die gleichnamigen Dateien ersetzen.
+Nicht das Repository löschen, nicht die bisherige App neu installieren.
+Die Datei HINWEIS.txt muss nicht hochgeladen werden.
+
+Nach Commit changes und GitHub-Pages-Veröffentlichung die App online nochmals
+öffnen bzw. aktualisieren. Der aktualisierte Offline-Cache wird automatisch
+übernommen. Das Logo zeigt MATCHPLAY in der Kopfzeile und im Startbildschirm-
+Icon. Bestehende Rundendaten, Golfplätze und Supabase-Einstellungen bleiben
+unverändert. Keine SQL-Änderung nötig.
+
+iOS kann ein bereits installiertes Startbildschirm-Symbol zwischenspeichern.
+Falls es sich nicht ändert, zuerst über Verlauf → Sicherung die Runden sichern.
+Danach bei Bedarf das Safari-Lesezeichen neu zum Home-Bildschirm hinzufügen.
