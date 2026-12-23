@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173e34">
+  <meta name="description" content="Golf Matchplay – Einzel und Vierball mit Handicap-Ausgleich.">
+  <title>HS Matchplay | Harry Stämpfli</title>
+  <meta name="apple-mobile-web-app-title" content="HS Matchplay">
+  <link rel="icon" type="image/jpeg" href="hs-apple-icon.jpg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="header-inner">
+    <button class="brand" id="brand" aria-label="Match öffnen"><span class="hs-emblem"><img src="hs-emblem.png" alt="HS Golf-Logo"></span><span><b>MATCHPLAY</b><small>HARRY STÄMPFLI</small></span></button>
+    <nav aria-label="Hauptnavigation">
+      <button data-tab="match" class="active">Match</button>
+      <button data-tab="courses">Golfplätze</button>
+      <button data-tab="history">Verlauf</button>
+    </nav>
+  </div>
+</header>
+<main id="app" class="app"></main>
+<dialog id="course-dialog"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="logic.js"></script>
+<script src="backup.js"></script>
+<script src="cloud.js"></script>
+<script src="app.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>
